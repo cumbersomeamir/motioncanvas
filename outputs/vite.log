@@ -1,0 +1,9 @@
+
+> motioncanvas-demo@0.0.0 start
+> vite --host 127.0.0.1 --port 9000
+
+
+  VITE v4.5.14  ready in 546 ms
+
+  ➜  Local:   http://127.0.0.1:9000/
+2:59:29 AM [vite] hmr update /src/scenes/galaxy.meta
